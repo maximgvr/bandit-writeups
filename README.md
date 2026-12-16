@@ -1,6 +1,6 @@
 # Bandit Writeups
 
-[Bandit](https://overthewire.org/wargames/bandit/) is a beginner wargame by OverTheWire
+[Bandit](https://overthewire.org/wargames/bandit/) is a wargame by OverTheWire
 for learning Linux and the command line. You log in to a server over SSH, and each level
 hides the password for the next one somewhere on the system. Finding it means using
 the right commands.
