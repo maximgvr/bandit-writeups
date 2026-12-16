@@ -9,17 +9,9 @@ This repo documents my way through it: one short writeup per level with the goal
 the commands I used, and what I learned.
 
 ## Skills covered
-- **Remote access:** `ssh` with passwords and private keys, running commands over SSH
-- **Files:** hidden files, awkward filenames, file types with `file`, comparing files with `diff`
-- **Searching:** `find` by size, owner, group and permissions
-- **Text processing:** `grep`, `sort`, `uniq`, `tr`, pulling text out of binary files with `strings`
-- **Shell basics:** quoting, globs (`*`), pipes (`|`), redirection, writing shell scripts and loops
-- **Data formats:** Base64, ROT13, hex dumps (`xxd`), compressed archives (`gzip`, `bzip2`, `tar`)
-- **Networking:** `nc`, SSL/TLS connections with `openssl s_client`, port scanning with `nmap`
-- **Permissions:** setuid binaries, running commands as another user
-- **Automation:** cron jobs and the scripts they run
-- **Restricted environments:** breaking out of limited shells and pagers (`more`, `vi`)
-- **Git:** cloning repos, reading history, branches and tags
+SSH · files and permissions · searching · text processing · pipes and redirection ·
+shell scripting · encoding and compression · networking · cron jobs ·
+escaping restricted shells · git
 
 ## Progress
 Levels 0–10 completed.
